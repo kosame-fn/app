@@ -1,0 +1,5 @@
+{
+  "name": "Karaoke Master - 楽曲管理アプリ",
+  "description": "カラオケの持ち歌を管理・分析し、スコアを記録できるWebアプリです。ランダム選曲機能やダッシュボード機能も搭載しています。",
+  "requestFramePermissions": []
+}
